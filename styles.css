@@ -1,0 +1,78 @@
+* {
+    /* background-color: #faf9f8; */
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Home Page Styles */
+
+.container {
+    background-image: url("recipes/img/main-hero.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 780px;
+    /* opacity: 0.6; */
+}
+
+.contents {
+   text-align: center;
+   padding: 140px 20px;
+   position: relative;
+   top: 0;
+   z-index: 1;
+}
+
+/* .shape {
+    height: 600px;
+    width: 700px;
+    background-color: #ffff;
+    margin-top: -450px;
+    margin-left: 350px;
+    opacity: 0.6;
+    border-radius: 20px;
+} */
+
+.main {
+    font-size: 32px;
+    /* border: 2px solid #55ACEE; */
+    color: #ffff;
+    background-color: #660000;
+    width: 250px;
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+    margin: 40px auto;
+    /* margin-left: 520px; */
+}
+
+.links li a {
+    list-style-type: none;
+    text-decoration: none;
+    color: #660000;
+    background-color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 10px;
+    justify-content: right;
+    border-radius: 4px;
+}
+
+.links li a:hover {
+    color: #fff;
+    background-color: #660000;
+}
+
+.links li {
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;
+    text-align: center;
+}
+
+.links {
+    text-align: justify;
+    text-align-last: left;
+    margin-left: 200px;
+}

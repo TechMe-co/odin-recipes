@@ -13,7 +13,6 @@
     background-repeat: no-repeat;
     background-size: cover;
     height: 780px;
-    /* opacity: 0.6; */
 }
 
 .contents {
@@ -23,20 +22,9 @@
    top: 0;
    z-index: 1;
 }
-
-/* .shape {
-    height: 600px;
-    width: 700px;
-    background-color: #ffff;
-    margin-top: -450px;
-    margin-left: 350px;
-    opacity: 0.6;
-    border-radius: 20px;
-} */
-
+ 
 .main {
     font-size: 32px;
-    /* border: 2px solid #55ACEE; */
     color: #ffff;
     background-color: #660000;
     width: 250px;
@@ -44,7 +32,6 @@
     padding: 10px;
     text-align: center;
     margin: 40px auto;
-    /* margin-left: 520px; */
 }
 
 .links li a {
@@ -55,7 +42,7 @@
     font-size: 24px;
     font-weight: bold;
     padding: 10px;
-    justify-content: right;
+    justify-content: center;
     border-radius: 4px;
 }
 
@@ -66,15 +53,14 @@
 
 .links li {
     display: inline-block;
-    padding: 10px;
-    margin: 5px;
     text-align: center;
+    margin-left: -60px;
 }
 
 .links {
     text-align: justify;
-    text-align-last: left;
-    margin-left: 200px;
+    text-align-last: center;
+    margin-left: 150px;
 }
 
 /* Recipes page */

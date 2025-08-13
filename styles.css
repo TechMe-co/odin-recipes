@@ -76,3 +76,89 @@
     text-align-last: left;
     margin-left: 200px;
 }
+
+/* Recipes page */
+.contents-1 {
+    background-color: #fefbd8
+}
+
+.top-1 h1 {
+    font-size: 28px;
+    text-decoration: underline;
+}
+
+.top-1 > h1, a {
+    display: inline-block;
+    margin: 40px;
+
+}
+
+.top-1 > a {
+    margin-left: 600px;
+    text-decoration: none;
+    color: #660000;
+    padding: 10px;
+    font-size: 18px;
+}
+
+.top-1 > a:hover {
+    background-color: #660000;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.top-2 {
+    margin: 20px;
+}
+
+.top-2 > h2, p {
+    margin-left: 420px;
+    /* margin-top: 40px; */
+    padding: 5px;
+}
+
+.top-2 > p {
+    font-size: 18px;
+}
+
+.top-2 > img {
+    margin-top: -220px;
+    padding: 10px;
+    border-radius: 100px;
+}
+
+.top-2 > h2 {
+    color: #660000;
+}
+
+hr {
+    border: 1px solid #660000;
+    width: 650px;
+    margin: auto 220px;
+}
+
+.top-4 > h3 , .top-3 > h3 {
+    font-size: 24px;
+    color: #660000;
+    margin: 25px;
+}
+
+.top-4 > ol , .top-3 > ul {
+    margin: 20px;
+    padding: 10px;
+}
+
+.top-3 ul li {
+    list-style-type: square;
+    font-size: 18px;
+}
+
+.top-4 > ol {
+    list-style-type: upper-alpha;
+    font-size: 18px;
+}
+
+.top-4 ol li {
+    padding: 2px;
+    margin: 10px;
+}
